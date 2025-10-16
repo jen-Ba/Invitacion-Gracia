@@ -1,0 +1,104 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1); /* verdes campestres suaves */
+  color: #2f2f2f;
+  text-align: center;
+  padding: 30px 15px;
+  margin: 0;
+}
+
+.card {
+  background: #fff8dc; /* color tipo beige/madera clara */
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  max-width: 480px;
+  margin: auto;
+  padding: 25px;
+  border: 2px solid #4e342e; /* borde tipo madera */
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #2e8b57; /* verde bosque */
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #3e2723; /* marrón */
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1em;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+button {
+  font-size: 1em;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+  max-width: 220px;
+}
+
+.accept {
+  background-color: #2e8b57; /* verde bosque */
+  color: white;
+}
+
+.accept:hover {
+  background-color: #276749;
+  transform: scale(1.05);
+}
+
+.decline {
+  background-color: #8b4513; /* marrón madera */
+  color: white;
+}
+
+.decline:hover {
+  background-color: #6f3a0d;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: #3e2723;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+  .card {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 1.5em;
+  }
+  h2 {
+    font-size: 1em;
+  }
+  p {
+    font-size: 0.95em;
+  }
+}
